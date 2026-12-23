@@ -11,8 +11,8 @@ android {
         applicationId = "com.maxiaol624.wordtrail"
         minSdk = 26
         targetSdk = 37
-        versionCode = 2
-        versionName = "0.2.0"
+        versionCode = 3
+        versionName = "0.3.0"
     }
 
     buildFeatures {
@@ -32,6 +32,7 @@ dependencies {
     implementation("androidx.room:room-runtime:2.8.5")
     implementation("androidx.work:work-runtime:2.12.0")
     implementation("androidx.datastore:datastore-preferences:1.3.0")
+    implementation("com.google.code.gson:gson:2.11.0")
     ksp("androidx.room:room-compiler:2.8.5")
     testImplementation("junit:junit:4.13.2")
 }

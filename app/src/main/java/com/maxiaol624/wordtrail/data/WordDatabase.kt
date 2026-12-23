@@ -186,7 +186,7 @@ interface WordDao {
     suspend fun insertBook(book: WordBook): Long
 
     @Transaction
-    suspend fun insertSampleBook(book: WordBook, words: List<Word>): Long {
+    suspend fun insertBookWithWords(book: WordBook, words: List<Word>): Long {
         val id = insertBook(book)
         if (id != -1L) insertWords(words.map { it.copy(bookId = id) })
         return id

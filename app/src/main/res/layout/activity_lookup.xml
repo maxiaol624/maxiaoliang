@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:focusableInTouchMode="true"
+        android:padding="@dimen/catalog_padding">
+
+        <Button
+            android:id="@+id/back"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/back" />
+
+        <TextView
+            style="@style/StatisticsHeading"
+            android:layout_marginTop="10dp"
+            android:text="@string/lookup_title"
+            android:textSize="28sp" />
+
+        <TextView
+            style="@style/StatisticsText"
+            android:layout_marginTop="6dp"
+            android:text="@string/lookup_source" />
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:gravity="center_vertical"
+            android:background="@drawable/card_background" android:padding="8dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/query"
+                android:importantForAutofill="no"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:background="@null"
+                android:hint="@string/lookup_hint" android:minHeight="48dp"
+                android:imeOptions="actionSearch" android:inputType="textNoSuggestions"
+                android:maxLength="80" android:maxLines="1"
+                android:paddingHorizontal="10dp" android:textColor="@color/ink"
+                android:textColorHint="@color/ink_secondary" android:textSize="17sp" />
+
+            <Button
+                android:id="@+id/search"
+                style="@style/WordTrailPrimary"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:minWidth="76dp" android:text="@string/lookup_search" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/status"
+            style="@style/StatisticsText"
+            android:layout_marginTop="22dp" android:accessibilityLiveRegion="polite"
+            android:text="@string/lookup_suggested" />
+
+        <LinearLayout
+            android:id="@+id/suggestions"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:orientation="horizontal">
+            <Button
+                android:id="@+id/apple"
+                style="@style/WordTrailButton"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:paddingHorizontal="4dp"
+                android:text="@string/lookup_example_one" />
+            <Button
+                android:id="@+id/journey"
+                style="@style/WordTrailButton"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginHorizontal="8dp"
+                android:paddingHorizontal="4dp" android:text="@string/lookup_example_two" />
+            <Button
+                android:id="@+id/explore"
+                style="@style/WordTrailButton"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:paddingHorizontal="4dp"
+                android:text="@string/lookup_example_three" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/results"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </LinearLayout>
+</ScrollView>

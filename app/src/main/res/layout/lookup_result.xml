@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/StatisticsCard"
+    android:layout_marginTop="12dp"
+    android:padding="16dp">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView
+            android:id="@+id/term"
+            style="@style/StatisticsHeading"
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_marginEnd="8dp" android:textIsSelectable="true"
+            android:textSize="22sp" />
+        <Button
+            android:id="@+id/save"
+            style="@style/WordTrailCream"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="@string/lookup_add" />
+    </LinearLayout>
+    <TextView
+        android:id="@+id/meaning"
+        style="@style/StatisticsText"
+        android:layout_marginTop="8dp" android:lineSpacingExtra="4dp"
+        android:textIsSelectable="true" android:textSize="16sp" />
+</LinearLayout>

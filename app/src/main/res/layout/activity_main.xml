@@ -168,6 +168,17 @@
             </LinearLayout>
 
             <Button
+                android:id="@+id/open_lookup"
+                style="@style/WordTrailTool"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:drawableStart="@drawable/ic_lookup"
+                android:drawableEnd="@drawable/ic_page_next"
+                android:minHeight="60dp"
+                android:text="@string/lookup_title" />
+
+            <Button
                 android:id="@+id/add_widget"
                 style="@style/WordTrailTool"
                 android:layout_width="match_parent"

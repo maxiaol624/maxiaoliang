@@ -37,6 +37,9 @@ class MainActivity : AppCompatActivity() {
         binding.openBooks.setOnClickListener {
             startActivity(Intent(this, CatalogActivity::class.java))
         }
+        binding.openLookup.setOnClickListener {
+            startActivity(Intent(this, LookupActivity::class.java))
+        }
         binding.openStatistics.setOnClickListener {
             startActivity(Intent(this, StatisticsActivity::class.java))
         }

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lookup_title">在线查词</string>
+    <string name="lookup_source">查询时仅将输入的词发送给有道词典</string>
+    <string name="lookup_cancel">取消</string>
+    <string name="lookup_hint">英文单词或短语</string>
+    <string name="lookup_search">查询</string>
+    <string name="lookup_retry">重试</string>
+    <string name="lookup_invalid">请输入英文单词或短语，如 apple</string>
+    <string name="lookup_empty">没有查到相关词条，换个拼写试试。</string>
+    <string name="lookup_failed">暂时无法连接词典，请检查网络或稍后重试。已保存的单词仍可离线学习。</string>
+    <string name="lookup_loading">正在查询有道词典…</string>
+    <string name="lookup_suggested">试试这些词</string>
+    <string name="lookup_results">有道词典 · %1$d 条结果</string>
+    <string name="lookup_add">加入词本</string>
+    <string name="lookup_book">将「%1$s」加入词本</string>
+    <string name="lookup_saved">已将「%1$s」加入「%2$s」</string>
+    <string name="lookup_create">新建词本并加入</string>
+    <string name="lookup_first_book">我的生词本</string>
+    <string name="lookup_example_one" translatable="false">apple</string>
+    <string name="lookup_example_two" translatable="false">journey</string>
+    <string name="lookup_example_three" translatable="false">explore</string>
+</resources>
